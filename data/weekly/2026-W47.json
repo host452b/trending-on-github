@@ -1,11 +1,11 @@
 {
   "granularity": "weekly",
-  "run_date_utc": "2026-11-21T07:31:02Z",
+  "run_date_utc": "2026-11-22T07:12:37Z",
   "period": {
-    "start": "2026-11-15",
-    "end": "2026-11-21",
-    "label_iso": "2026-11-15/2026-11-21",
-    "label_compact": "2026.11.15-2026.11.21"
+    "start": "2026-11-16",
+    "end": "2026-11-22",
+    "label_iso": "2026-11-16/2026-11-22",
+    "label_compact": "2026.11.16-2026.11.22"
   },
   "source_url": "https://github.com/trending?since=weekly",
   "count": 13,
@@ -18,11 +18,11 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 13971,
-      "forks_total": 1394,
+      "stars_total": 14225,
+      "forks_total": 1415,
       "contributors_visible": 0,
-      "period_stars": 3555,
-      "period_stars_label": "3,555 stars 2026.11.15-2026.11.21"
+      "period_stars": 3396,
+      "period_stars_label": "3,396 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 11136,
-      "forks_total": 1413,
+      "stars_total": 11586,
+      "forks_total": 1451,
       "contributors_visible": 0,
-      "period_stars": 2152,
-      "period_stars_label": "2,152 stars 2026.11.15-2026.11.21"
+      "period_stars": 2431,
+      "period_stars_label": "2,431 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 3,
@@ -46,11 +46,11 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 9610,
-      "forks_total": 770,
+      "stars_total": 9968,
+      "forks_total": 798,
       "contributors_visible": 0,
-      "period_stars": 5224,
-      "period_stars_label": "5,224 stars 2026.11.15-2026.11.21"
+      "period_stars": 4400,
+      "period_stars_label": "4,400 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 4,
@@ -60,11 +60,11 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 54877,
-      "forks_total": 4531,
+      "stars_total": 55186,
+      "forks_total": 4575,
       "contributors_visible": 0,
-      "period_stars": 4457,
-      "period_stars_label": "4,457 stars 2026.11.15-2026.11.21"
+      "period_stars": 4032,
+      "period_stars_label": "4,032 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 5,
@@ -74,11 +74,11 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars_total": 71591,
-      "forks_total": 6342,
+      "stars_total": 72187,
+      "forks_total": 6391,
       "contributors_visible": 0,
-      "period_stars": 3788,
-      "period_stars_label": "3,788 stars 2026.11.15-2026.11.21"
+      "period_stars": 4198,
+      "period_stars_label": "4,198 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 6,
@@ -88,11 +88,11 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 58583,
-      "forks_total": 4889,
+      "stars_total": 58727,
+      "forks_total": 4907,
       "contributors_visible": 0,
-      "period_stars": 3306,
-      "period_stars_label": "3,306 stars 2026.11.15-2026.11.21"
+      "period_stars": 2795,
+      "period_stars_label": "2,795 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 7,
@@ -102,11 +102,11 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 7480,
-      "forks_total": 1471,
+      "stars_total": 7670,
+      "forks_total": 1485,
       "contributors_visible": 0,
-      "period_stars": 3471,
-      "period_stars_label": "3,471 stars 2026.11.15-2026.11.21"
+      "period_stars": 3113,
+      "period_stars_label": "3,113 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 8,
@@ -116,11 +116,11 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 20859,
-      "forks_total": 2128,
+      "stars_total": 21064,
+      "forks_total": 2149,
       "contributors_visible": 0,
-      "period_stars": 3621,
-      "period_stars_label": "3,621 stars 2026.11.15-2026.11.21"
+      "period_stars": 3792,
+      "period_stars_label": "3,792 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 9,
@@ -130,11 +130,11 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 31463,
-      "forks_total": 2470,
+      "stars_total": 31929,
+      "forks_total": 2505,
       "contributors_visible": 0,
-      "period_stars": 4131,
-      "period_stars_label": "4,131 stars 2026.11.15-2026.11.21"
+      "period_stars": 3967,
+      "period_stars_label": "3,967 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 10,
@@ -144,11 +144,11 @@
       "url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars_total": 2315,
-      "forks_total": 194,
+      "stars_total": 2363,
+      "forks_total": 199,
       "contributors_visible": 0,
-      "period_stars": 582,
-      "period_stars_label": "582 stars 2026.11.15-2026.11.21"
+      "period_stars": 524,
+      "period_stars_label": "524 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 11,
@@ -158,11 +158,11 @@
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars_total": 16962,
-      "forks_total": 1489,
+      "stars_total": 17199,
+      "forks_total": 1503,
       "contributors_visible": 0,
-      "period_stars": 2476,
-      "period_stars_label": "2,476 stars 2026.11.15-2026.11.21"
+      "period_stars": 2041,
+      "period_stars_label": "2,041 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 12,
@@ -172,11 +172,11 @@
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars_total": 30993,
-      "forks_total": 2827,
+      "stars_total": 31136,
+      "forks_total": 2838,
       "contributors_visible": 0,
-      "period_stars": 7539,
-      "period_stars_label": "7,539 stars 2026.11.15-2026.11.21"
+      "period_stars": 7240,
+      "period_stars_label": "7,240 stars 2026.11.16-2026.11.22"
     },
     {
       "rank": 13,
@@ -186,11 +186,11 @@
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 8997,
-      "forks_total": 820,
+      "stars_total": 9383,
+      "forks_total": 843,
       "contributors_visible": 0,
-      "period_stars": 3268,
-      "period_stars_label": "3,268 stars 2026.11.15-2026.11.21"
+      "period_stars": 3598,
+      "period_stars_label": "3,598 stars 2026.11.16-2026.11.22"
     }
   ]
 }
