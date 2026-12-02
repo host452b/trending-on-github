@@ -1,11 +1,11 @@
 {
   "granularity": "weekly",
-  "run_date_utc": "2026-12-01T16:23:33Z",
+  "run_date_utc": "2026-12-02T21:50:03Z",
   "period": {
-    "start": "2026-11-25",
-    "end": "2026-12-01",
-    "label_iso": "2026-11-25/2026-12-01",
-    "label_compact": "2026.11.25-2026.12.01"
+    "start": "2026-11-26",
+    "end": "2026-12-02",
+    "label_iso": "2026-11-26/2026-12-02",
+    "label_compact": "2026.11.26-2026.12.02"
   },
   "source_url": "https://github.com/trending?since=weekly",
   "count": 15,
@@ -18,11 +18,11 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 16019,
-      "forks_total": 1415,
+      "stars_total": 16199,
+      "forks_total": 1425,
       "contributors_visible": 0,
-      "period_stars": 1258,
-      "period_stars_label": "1,258 stars 2026.11.25-2026.12.01"
+      "period_stars": 1222,
+      "period_stars_label": "1,222 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 15153,
-      "forks_total": 1816,
+      "stars_total": 15660,
+      "forks_total": 1854,
       "contributors_visible": 0,
-      "period_stars": 2555,
-      "period_stars_label": "2,555 stars 2026.11.25-2026.12.01"
+      "period_stars": 2622,
+      "period_stars_label": "2,622 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 3,
@@ -46,11 +46,11 @@
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "stars_total": 12184,
-      "forks_total": 798,
+      "stars_total": 12394,
+      "forks_total": 806,
       "contributors_visible": 0,
-      "period_stars": 1547,
-      "period_stars_label": "1,547 stars 2026.11.25-2026.12.01"
+      "period_stars": 1487,
+      "period_stars_label": "1,487 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 4,
@@ -60,11 +60,11 @@
       "url": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "stars_total": 5882,
-      "forks_total": 851,
+      "stars_total": 6228,
+      "forks_total": 903,
       "contributors_visible": 0,
-      "period_stars": 2264,
-      "period_stars_label": "2,264 stars 2026.11.25-2026.12.01"
+      "period_stars": 2504,
+      "period_stars_label": "2,504 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 5,
@@ -74,11 +74,11 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars_total": 57667,
-      "forks_total": 4653,
+      "stars_total": 57892,
+      "forks_total": 4673,
       "contributors_visible": 0,
-      "period_stars": 1889,
-      "period_stars_label": "1,889 stars 2026.11.25-2026.12.01"
+      "period_stars": 1761,
+      "period_stars_label": "1,761 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 6,
@@ -88,11 +88,11 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
-      "stars_total": 78726,
-      "forks_total": 7121,
+      "stars_total": 79509,
+      "forks_total": 7252,
       "contributors_visible": 0,
-      "period_stars": 4887,
-      "period_stars_label": "4,887 stars 2026.11.25-2026.12.01"
+      "period_stars": 4939,
+      "period_stars_label": "4,939 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 7,
@@ -102,11 +102,11 @@
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_total": 60063,
-      "forks_total": 4846,
+      "stars_total": 60203,
+      "forks_total": 4855,
       "contributors_visible": 0,
-      "period_stars": 1006,
-      "period_stars_label": "1,006 stars 2026.11.25-2026.12.01"
+      "period_stars": 969,
+      "period_stars_label": "969 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 8,
@@ -116,11 +116,11 @@
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "stars_total": 9325,
-      "forks_total": 1545,
+      "stars_total": 9499,
+      "forks_total": 1554,
       "contributors_visible": 0,
-      "period_stars": 1300,
-      "period_stars_label": "1,300 stars 2026.11.25-2026.12.01"
+      "period_stars": 1116,
+      "period_stars_label": "1,116 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 9,
@@ -130,11 +130,11 @@
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "stars_total": 22359,
-      "forks_total": 2112,
+      "stars_total": 22490,
+      "forks_total": 2110,
       "contributors_visible": 0,
-      "period_stars": 947,
-      "period_stars_label": "947 stars 2026.11.25-2026.12.01"
+      "period_stars": 883,
+      "period_stars_label": "883 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 10,
@@ -144,11 +144,11 @@
       "url": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "stars_total": 34271,
-      "forks_total": 2667,
+      "stars_total": 34467,
+      "forks_total": 2683,
       "contributors_visible": 0,
-      "period_stars": 1655,
-      "period_stars_label": "1,655 stars 2026.11.25-2026.12.01"
+      "period_stars": 1529,
+      "period_stars_label": "1,529 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 11,
@@ -158,11 +158,11 @@
       "url": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "stars_total": 2717,
-      "forks_total": 216,
+      "stars_total": 2758,
+      "forks_total": 218,
       "contributors_visible": 0,
-      "period_stars": 259,
-      "period_stars_label": "259 stars 2026.11.25-2026.12.01"
+      "period_stars": 253,
+      "period_stars_label": "253 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 12,
@@ -172,11 +172,11 @@
       "url": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "stars_total": 18682,
-      "forks_total": 1597,
+      "stars_total": 18822,
+      "forks_total": 1620,
       "contributors_visible": 0,
-      "period_stars": 1105,
-      "period_stars_label": "1,105 stars 2026.11.25-2026.12.01"
+      "period_stars": 1015,
+      "period_stars_label": "1,015 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 13,
@@ -186,11 +186,11 @@
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars_total": 55534,
-      "forks_total": 3939,
+      "stars_total": 55839,
+      "forks_total": 3951,
       "contributors_visible": 0,
-      "period_stars": 1722,
-      "period_stars_label": "1,722 stars 2026.11.25-2026.12.01"
+      "period_stars": 1935,
+      "period_stars_label": "1,935 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 14,
@@ -200,11 +200,11 @@
       "url": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "stars_total": 32304,
-      "forks_total": 2853,
+      "stars_total": 32408,
+      "forks_total": 2858,
       "contributors_visible": 0,
-      "period_stars": 975,
-      "period_stars_label": "975 stars 2026.11.25-2026.12.01"
+      "period_stars": 826,
+      "period_stars_label": "826 stars 2026.11.26-2026.12.02"
     },
     {
       "rank": 15,
@@ -212,13 +212,13 @@
       "name": "ffmpeg-skill",
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 13294,
-      "forks_total": 1058,
+      "stars_total": 13690,
+      "forks_total": 1086,
       "contributors_visible": 0,
-      "period_stars": 2904,
-      "period_stars_label": "2,904 stars 2026.11.25-2026.12.01"
+      "period_stars": 2804,
+      "period_stars_label": "2,804 stars 2026.11.26-2026.12.02"
     }
   ]
 }
