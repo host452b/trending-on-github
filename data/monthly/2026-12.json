@@ -1,14 +1,14 @@
 {
   "granularity": "monthly",
-  "run_date_utc": "2026-12-02T21:50:05Z",
+  "run_date_utc": "2026-12-04T01:18:23Z",
   "period": {
-    "start": "2026-11-03",
-    "end": "2026-12-02",
-    "label_iso": "2026-11-03/2026-12-02",
-    "label_compact": "2026.11.03-2026.12.02"
+    "start": "2026-11-05",
+    "end": "2026-12-04",
+    "label_iso": "2026-11-05/2026-12-04",
+    "label_compact": "2026.11.05-2026.12.04"
   },
   "source_url": "https://github.com/trending?since=monthly",
-  "count": 19,
+  "count": 20,
   "items": [
     {
       "rank": 1,
@@ -18,11 +18,11 @@
       "url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars_total": 65162,
-      "forks_total": 3628,
+      "stars_total": 66234,
+      "forks_total": 3689,
       "contributors_visible": 0,
-      "period_stars": 20003,
-      "period_stars_label": "20,003 stars 2026.11.03-2026.12.02"
+      "period_stars": 19701,
+      "period_stars_label": "19,701 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
-      "stars_total": 81622,
-      "forks_total": 5562,
+      "stars_total": 82061,
+      "forks_total": 5592,
       "contributors_visible": 0,
-      "period_stars": 25473,
-      "period_stars_label": "25,473 stars 2026.11.03-2026.12.02"
+      "period_stars": 24416,
+      "period_stars_label": "24,416 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 3,
@@ -46,11 +46,11 @@
       "url": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "stars_total": 30040,
-      "forks_total": 4284,
+      "stars_total": 30331,
+      "forks_total": 4336,
       "contributors_visible": 0,
-      "period_stars": 19783,
-      "period_stars_label": "19,783 stars 2026.11.03-2026.12.02"
+      "period_stars": 18938,
+      "period_stars_label": "18,938 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 4,
@@ -60,11 +60,11 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars_total": 87287,
-      "forks_total": 15184,
+      "stars_total": 88546,
+      "forks_total": 15333,
       "contributors_visible": 0,
-      "period_stars": 49700,
-      "period_stars_label": "49,700 stars 2026.11.03-2026.12.02"
+      "period_stars": 45414,
+      "period_stars_label": "45,414 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 5,
@@ -74,11 +74,11 @@
       "url": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars_total": 203616,
-      "forks_total": 23840,
+      "stars_total": 204054,
+      "forks_total": 23885,
       "contributors_visible": 0,
-      "period_stars": 17593,
-      "period_stars_label": "17,593 stars 2026.11.03-2026.12.02"
+      "period_stars": 17590,
+      "period_stars_label": "17,590 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 6,
@@ -88,11 +88,11 @@
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars_total": 121379,
-      "forks_total": 10578,
+      "stars_total": 121614,
+      "forks_total": 10595,
       "contributors_visible": 0,
-      "period_stars": 13258,
-      "period_stars_label": "13,258 stars 2026.11.03-2026.12.02"
+      "period_stars": 10766,
+      "period_stars_label": "10,766 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 7,
@@ -102,11 +102,11 @@
       "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars_total": 11300,
-      "forks_total": 1787,
+      "stars_total": 11773,
+      "forks_total": 1829,
       "contributors_visible": 0,
-      "period_stars": 6655,
-      "period_stars_label": "6,655 stars 2026.11.03-2026.12.02"
+      "period_stars": 6997,
+      "period_stars_label": "6,997 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 8,
@@ -116,11 +116,11 @@
       "url": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars_total": 16199,
-      "forks_total": 1425,
+      "stars_total": 16360,
+      "forks_total": 1379,
       "contributors_visible": 0,
-      "period_stars": 6273,
-      "period_stars_label": "6,273 stars 2026.11.03-2026.12.02"
+      "period_stars": 6555,
+      "period_stars_label": "6,555 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 9,
@@ -130,11 +130,11 @@
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
-      "stars_total": 92919,
-      "forks_total": 2646,
+      "stars_total": 93649,
+      "forks_total": 2667,
       "contributors_visible": 0,
-      "period_stars": 39629,
-      "period_stars_label": "39,629 stars 2026.11.03-2026.12.02"
+      "period_stars": 37714,
+      "period_stars_label": "37,714 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 10,
@@ -144,11 +144,11 @@
       "url": "https://github.com/HKUDS/DeepTutor",
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
       "language": "Python",
-      "stars_total": 65161,
-      "forks_total": 7846,
+      "stars_total": 65427,
+      "forks_total": 7872,
       "contributors_visible": 0,
-      "period_stars": 11735,
-      "period_stars_label": "11,735 stars 2026.11.03-2026.12.02"
+      "period_stars": 11071,
+      "period_stars_label": "11,071 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 11,
@@ -158,11 +158,11 @@
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars_total": 44863,
-      "forks_total": 4128,
+      "stars_total": 45349,
+      "forks_total": 4173,
       "contributors_visible": 0,
-      "period_stars": 17257,
-      "period_stars_label": "17,257 stars 2026.11.03-2026.12.02"
+      "period_stars": 16764,
+      "period_stars_label": "16,764 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 12,
@@ -172,109 +172,123 @@
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars_total": 120930,
-      "forks_total": 7286,
+      "stars_total": 121579,
+      "forks_total": 7332,
       "contributors_visible": 0,
-      "period_stars": 21714,
-      "period_stars_label": "21,714 stars 2026.11.03-2026.12.02"
+      "period_stars": 20719,
+      "period_stars_label": "20,719 stars 2026.11.05-2026.12.04"
     },
     {
       "rank": 13,
+      "owner": "Jakeschincariol",
+      "name": "replica-skill",
+      "full_name": "Jakeschincariol/replica-skill",
+      "url": "https://github.com/Jakeschincariol/replica-skill",
+      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "language": "Python",
+      "stars_total": 11369,
+      "forks_total": 2087,
+      "contributors_visible": 0,
+      "period_stars": 4073,
+      "period_stars_label": "4,073 stars 2026.11.05-2026.12.04"
+    },
+    {
+      "rank": 14,
       "owner": "sherlock-project",
       "name": "sherlock",
       "full_name": "sherlock-project/sherlock",
       "url": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars_total": 120396,
-      "forks_total": 13685,
+      "stars_total": 120804,
+      "forks_total": 13718,
       "contributors_visible": 0,
-      "period_stars": 24973,
-      "period_stars_label": "24,973 stars 2026.11.03-2026.12.02"
+      "period_stars": 25668,
+      "period_stars_label": "25,668 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "owner": "AgriciDaniel",
       "name": "claude-seo",
       "full_name": "AgriciDaniel/claude-seo",
       "url": "https://github.com/AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
       "language": "Python",
-      "stars_total": 34228,
-      "forks_total": 4168,
+      "stars_total": 34508,
+      "forks_total": 4317,
       "contributors_visible": 0,
-      "period_stars": 8692,
-      "period_stars_label": "8,692 stars 2026.11.03-2026.12.02"
+      "period_stars": 8402,
+      "period_stars_label": "8,402 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 15,
+      "rank": 16,
       "owner": "google-labs-code",
       "name": "stitch-skills",
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars_total": 15660,
-      "forks_total": 1854,
+      "stars_total": 16141,
+      "forks_total": 1846,
       "contributors_visible": 0,
-      "period_stars": 6505,
-      "period_stars_label": "6,505 stars 2026.11.03-2026.12.02"
+      "period_stars": 7398,
+      "period_stars_label": "7,398 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 16,
+      "rank": 17,
       "owner": "heygen-com",
       "name": "hyperframes",
       "full_name": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars_total": 94735,
-      "forks_total": 8893,
+      "stars_total": 95386,
+      "forks_total": 9005,
       "contributors_visible": 0,
-      "period_stars": 17361,
-      "period_stars_label": "17,361 stars 2026.11.03-2026.12.02"
+      "period_stars": 17495,
+      "period_stars_label": "17,495 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 17,
+      "rank": 18,
       "owner": "elementalsouls",
       "name": "Claude-BugHunter",
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars_total": 33045,
-      "forks_total": 3303,
+      "stars_total": 34483,
+      "forks_total": 3371,
       "contributors_visible": 0,
-      "period_stars": 25825,
-      "period_stars_label": "25,825 stars 2026.11.03-2026.12.02"
+      "period_stars": 28887,
+      "period_stars_label": "28,887 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 18,
+      "rank": 19,
       "owner": "kajisho5",
       "name": "ffmpeg-skill",
       "full_name": "kajisho5/ffmpeg-skill",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars_total": 13690,
-      "forks_total": 1086,
+      "stars_total": 14022,
+      "forks_total": 1099,
       "contributors_visible": 0,
-      "period_stars": 9066,
-      "period_stars_label": "9,066 stars 2026.11.03-2026.12.02"
+      "period_stars": 9538,
+      "period_stars_label": "9,538 stars 2026.11.05-2026.12.04"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "owner": "vercel-labs",
       "name": "agent-browser",
       "full_name": "vercel-labs/agent-browser",
       "url": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "stars_total": 55155,
-      "forks_total": 3844,
+      "stars_total": 55343,
+      "forks_total": 3860,
       "contributors_visible": 0,
-      "period_stars": 10009,
-      "period_stars_label": "10,009 stars 2026.11.03-2026.12.02"
+      "period_stars": 10103,
+      "period_stars_label": "10,103 stars 2026.11.05-2026.12.04"
     }
   ]
 }
