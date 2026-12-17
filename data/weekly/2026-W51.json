@@ -1,11 +1,11 @@
 {
   "granularity": "weekly",
-  "run_date_utc": "2026-12-16T11:51:04Z",
+  "run_date_utc": "2026-12-17T06:19:16Z",
   "period": {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
-    "label_iso": "2026-12-10/2026-12-16",
-    "label_compact": "2026.12.10-2026.12.16"
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "label_iso": "2026-12-11/2026-12-17",
+    "label_compact": "2026.12.11-2026.12.17"
   },
   "source_url": "https://github.com/trending?since=weekly",
   "count": 18,
@@ -18,11 +18,11 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 41562,
-      "forks_total": 2763,
+      "stars_total": 41863,
+      "forks_total": 2761,
       "contributors_visible": 0,
-      "period_stars": 5826,
-      "period_stars_label": "5,826 stars 2026.12.10-2026.12.16"
+      "period_stars": 6499,
+      "period_stars_label": "6,499 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_total": 17159,
-      "forks_total": 3044,
+      "stars_total": 18255,
+      "forks_total": 3137,
       "contributors_visible": 0,
-      "period_stars": 5745,
-      "period_stars_label": "5,745 stars 2026.12.10-2026.12.16"
+      "period_stars": 7756,
+      "period_stars_label": "7,756 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 3,
@@ -46,11 +46,11 @@
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars_total": 18276,
-      "forks_total": 2149,
+      "stars_total": 18782,
+      "forks_total": 1918,
       "contributors_visible": 0,
-      "period_stars": 11968,
-      "period_stars_label": "11,968 stars 2026.12.10-2026.12.16"
+      "period_stars": 12710,
+      "period_stars_label": "12,710 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 4,
@@ -60,11 +60,11 @@
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars_total": 25200,
-      "forks_total": 2365,
+      "stars_total": 25385,
+      "forks_total": 2350,
       "contributors_visible": 0,
-      "period_stars": 5036,
-      "period_stars_label": "5,036 stars 2026.12.10-2026.12.16"
+      "period_stars": 5035,
+      "period_stars_label": "5,035 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 5,
@@ -74,11 +74,11 @@
       "url": "https://github.com/MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars_total": 3650,
-      "forks_total": 440,
+      "stars_total": 3708,
+      "forks_total": 439,
       "contributors_visible": 0,
-      "period_stars": 1218,
-      "period_stars_label": "1,218 stars 2026.12.10-2026.12.16"
+      "period_stars": 1071,
+      "period_stars_label": "1,071 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 6,
@@ -88,11 +88,11 @@
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars_total": 20868,
-      "forks_total": 1725,
+      "stars_total": 21356,
+      "forks_total": 1747,
       "contributors_visible": 0,
-      "period_stars": 7804,
-      "period_stars_label": "7,804 stars 2026.12.10-2026.12.16"
+      "period_stars": 6972,
+      "period_stars_label": "6,972 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 7,
@@ -102,11 +102,11 @@
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars_total": 95129,
-      "forks_total": 14785,
+      "stars_total": 95274,
+      "forks_total": 14604,
       "contributors_visible": 0,
-      "period_stars": 3337,
-      "period_stars_label": "3,337 stars 2026.12.10-2026.12.16"
+      "period_stars": 3507,
+      "period_stars_label": "3,507 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 8,
@@ -116,11 +116,11 @@
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars_total": 9514,
-      "forks_total": 1219,
+      "stars_total": 9677,
+      "forks_total": 1239,
       "contributors_visible": 0,
-      "period_stars": 3996,
-      "period_stars_label": "3,996 stars 2026.12.10-2026.12.16"
+      "period_stars": 3813,
+      "period_stars_label": "3,813 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 9,
@@ -130,11 +130,11 @@
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars_total": 7554,
-      "forks_total": 1244,
+      "stars_total": 7787,
+      "forks_total": 1252,
       "contributors_visible": 0,
-      "period_stars": 2937,
-      "period_stars_label": "2,937 stars 2026.12.10-2026.12.16"
+      "period_stars": 2714,
+      "period_stars_label": "2,714 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 10,
@@ -144,11 +144,11 @@
       "url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars_total": 23922,
-      "forks_total": 2489,
+      "stars_total": 24013,
+      "forks_total": 2495,
       "contributors_visible": 0,
-      "period_stars": 1038,
-      "period_stars_label": "1,038 stars 2026.12.10-2026.12.16"
+      "period_stars": 1082,
+      "period_stars_label": "1,082 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 11,
@@ -158,11 +158,11 @@
       "url": "https://github.com/forcedotcom/sf-skills",
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
-      "stars_total": 1694,
-      "forks_total": 474,
+      "stars_total": 1730,
+      "forks_total": 471,
       "contributors_visible": 0,
-      "period_stars": 446,
-      "period_stars_label": "446 stars 2026.12.10-2026.12.16"
+      "period_stars": 483,
+      "period_stars_label": "483 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 12,
@@ -172,11 +172,11 @@
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars_total": 273369,
-      "forks_total": 62653,
+      "stars_total": 273642,
+      "forks_total": 62450,
       "contributors_visible": 0,
-      "period_stars": 3788,
-      "period_stars_label": "3,788 stars 2026.12.10-2026.12.16"
+      "period_stars": 4237,
+      "period_stars_label": "4,237 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 13,
@@ -186,11 +186,11 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 187757,
-      "forks_total": 12100,
+      "stars_total": 189769,
+      "forks_total": 12235,
       "contributors_visible": 0,
-      "period_stars": 19879,
-      "period_stars_label": "19,879 stars 2026.12.10-2026.12.16"
+      "period_stars": 19863,
+      "period_stars_label": "19,863 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 14,
@@ -200,11 +200,11 @@
       "url": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars_total": 73877,
-      "forks_total": 9154,
+      "stars_total": 74161,
+      "forks_total": 9174,
       "contributors_visible": 0,
-      "period_stars": 8856,
-      "period_stars_label": "8,856 stars 2026.12.10-2026.12.16"
+      "period_stars": 7890,
+      "period_stars_label": "7,890 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 15,
@@ -214,11 +214,11 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars_total": 12878,
-      "forks_total": 1084,
+      "stars_total": 13082,
+      "forks_total": 1061,
       "contributors_visible": 0,
-      "period_stars": 3050,
-      "period_stars_label": "3,050 stars 2026.12.10-2026.12.16"
+      "period_stars": 2534,
+      "period_stars_label": "2,534 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 16,
@@ -228,11 +228,11 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars_total": 214340,
-      "forks_total": 12732,
+      "stars_total": 214887,
+      "forks_total": 12582,
       "contributors_visible": 0,
-      "period_stars": 6805,
-      "period_stars_label": "6,805 stars 2026.12.10-2026.12.16"
+      "period_stars": 7014,
+      "period_stars_label": "7,014 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 17,
@@ -242,11 +242,11 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 9488,
-      "forks_total": 1220,
+      "stars_total": 10410,
+      "forks_total": 1280,
       "contributors_visible": 0,
-      "period_stars": 876,
-      "period_stars_label": "876 stars 2026.12.10-2026.12.16"
+      "period_stars": 907,
+      "period_stars_label": "907 stars 2026.12.11-2026.12.17"
     },
     {
       "rank": 18,
@@ -256,11 +256,11 @@
       "url": "https://github.com/ArnasDon/wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars_total": 4866,
-      "forks_total": 8047,
+      "stars_total": 4932,
+      "forks_total": 8063,
       "contributors_visible": 0,
-      "period_stars": 923,
-      "period_stars_label": "923 stars 2026.12.10-2026.12.16"
+      "period_stars": 906,
+      "period_stars_label": "906 stars 2026.12.11-2026.12.17"
     }
   ]
 }
