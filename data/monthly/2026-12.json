@@ -1,11 +1,11 @@
 {
   "granularity": "monthly",
-  "run_date_utc": "2026-12-19T05:33:13Z",
+  "run_date_utc": "2026-12-20T05:27:55Z",
   "period": {
-    "start": "2026-11-20",
-    "end": "2026-12-19",
-    "label_iso": "2026-11-20/2026-12-19",
-    "label_compact": "2026.11.20-2026.12.19"
+    "start": "2026-11-21",
+    "end": "2026-12-20",
+    "label_iso": "2026-11-21/2026-12-20",
+    "label_compact": "2026.11.21-2026.12.20"
   },
   "source_url": "https://github.com/trending?since=monthly",
   "count": 18,
@@ -18,11 +18,11 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars_total": 46286,
-      "forks_total": 16657,
+      "stars_total": 46998,
+      "forks_total": 16922,
       "contributors_visible": 0,
-      "period_stars": 38149,
-      "period_stars_label": "38,149 stars 2026.11.20-2026.12.19"
+      "period_stars": 36442,
+      "period_stars_label": "36,442 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 2,
@@ -32,11 +32,11 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars_total": 39530,
-      "forks_total": 3644,
+      "stars_total": 39749,
+      "forks_total": 3659,
       "contributors_visible": 0,
-      "period_stars": 29282,
-      "period_stars_label": "29,282 stars 2026.11.20-2026.12.19"
+      "period_stars": 28307,
+      "period_stars_label": "28,307 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 3,
@@ -46,11 +46,11 @@
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_total": 12078,
-      "forks_total": 1416,
+      "stars_total": 12307,
+      "forks_total": 1444,
       "contributors_visible": 0,
-      "period_stars": 3939,
-      "period_stars_label": "3,939 stars 2026.11.20-2026.12.19"
+      "period_stars": 4307,
+      "period_stars_label": "4,307 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 4,
@@ -60,11 +60,11 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars_total": 85721,
-      "forks_total": 7756,
+      "stars_total": 85951,
+      "forks_total": 7796,
       "contributors_visible": 0,
-      "period_stars": 16343,
-      "period_stars_label": "16,343 stars 2026.11.20-2026.12.19"
+      "period_stars": 15712,
+      "period_stars_label": "15,712 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 5,
@@ -74,25 +74,25 @@
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars_total": 74649,
-      "forks_total": 6853,
+      "stars_total": 74815,
+      "forks_total": 6869,
       "contributors_visible": 0,
-      "period_stars": 15466,
-      "period_stars_label": "15,466 stars 2026.11.20-2026.12.19"
+      "period_stars": 14808,
+      "period_stars_label": "14,808 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 6,
-      "owner": "google-labs-code",
-      "name": "stitch-skills",
-      "full_name": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "owner": "stablyai",
+      "name": "orca",
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars_total": 18445,
-      "forks_total": 1807,
+      "stars_total": 197143,
+      "forks_total": 12768,
       "contributors_visible": 0,
-      "period_stars": 8274,
-      "period_stars_label": "8,274 stars 2026.11.20-2026.12.19"
+      "period_stars": 67271,
+      "period_stars_label": "67,271 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 7,
@@ -102,11 +102,11 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars_total": 105063,
-      "forks_total": 17611,
+      "stars_total": 105952,
+      "forks_total": 17728,
       "contributors_visible": 0,
-      "period_stars": 40618,
-      "period_stars_label": "40,618 stars 2026.11.20-2026.12.19"
+      "period_stars": 40427,
+      "period_stars_label": "40,427 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 8,
@@ -116,39 +116,39 @@
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars_total": 47857,
-      "forks_total": 10276,
+      "stars_total": 48051,
+      "forks_total": 10439,
       "contributors_visible": 0,
-      "period_stars": 6113,
-      "period_stars_label": "6,113 stars 2026.11.20-2026.12.19"
+      "period_stars": 6031,
+      "period_stars_label": "6,031 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 9,
+      "owner": "google-labs-code",
+      "name": "stitch-skills",
+      "full_name": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "language": "TypeScript",
+      "stars_total": 18510,
+      "forks_total": 1811,
+      "contributors_visible": 0,
+      "period_stars": 8057,
+      "period_stars_label": "8,057 stars 2026.11.21-2026.12.20"
+    },
+    {
+      "rank": 10,
       "owner": "cursor",
       "name": "plugins",
       "full_name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_total": 26254,
-      "forks_total": 2999,
+      "stars_total": 26464,
+      "forks_total": 3024,
       "contributors_visible": 0,
-      "period_stars": 9226,
-      "period_stars_label": "9,226 stars 2026.11.20-2026.12.19"
-    },
-    {
-      "rank": 10,
-      "owner": "stablyai",
-      "name": "orca",
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "stars_total": 194904,
-      "forks_total": 12607,
-      "contributors_visible": 0,
-      "period_stars": 66334,
-      "period_stars_label": "66,334 stars 2026.11.20-2026.12.19"
+      "period_stars": 9069,
+      "period_stars_label": "9,069 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 11,
@@ -158,67 +158,67 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": null,
-      "stars_total": 142566,
-      "forks_total": 15386,
+      "stars_total": 142960,
+      "forks_total": 15403,
       "contributors_visible": 0,
-      "period_stars": 14779,
-      "period_stars_label": "14,779 stars 2026.11.20-2026.12.19"
+      "period_stars": 14999,
+      "period_stars_label": "14,999 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 12,
-      "owner": "anthropics",
-      "name": "skills",
-      "full_name": "anthropics/skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Public repository for Agent Skills",
-      "language": "Python",
-      "stars_total": 209594,
-      "forks_total": 24532,
-      "contributors_visible": 0,
-      "period_stars": 12830,
-      "period_stars_label": "12,830 stars 2026.11.20-2026.12.19"
-    },
-    {
-      "rank": 13,
-      "owner": "obra",
-      "name": "superpowers",
-      "full_name": "obra/superpowers",
-      "url": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "stars_total": 340527,
-      "forks_total": 30309,
-      "contributors_visible": 0,
-      "period_stars": 23336,
-      "period_stars_label": "23,336 stars 2026.11.20-2026.12.19"
-    },
-    {
-      "rank": 14,
-      "owner": "jingyaogong",
-      "name": "minimind",
-      "full_name": "jingyaogong/minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars_total": 77453,
-      "forks_total": 10070,
-      "contributors_visible": 0,
-      "period_stars": 11298,
-      "period_stars_label": "11,298 stars 2026.11.20-2026.12.19"
-    },
-    {
-      "rank": 15,
       "owner": "mksglu",
       "name": "context-mode",
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_total": 42591,
-      "forks_total": 2803,
+      "stars_total": 42957,
+      "forks_total": 2831,
       "contributors_visible": 0,
-      "period_stars": 8378,
-      "period_stars_label": "8,378 stars 2026.11.20-2026.12.19"
+      "period_stars": 8666,
+      "period_stars_label": "8,666 stars 2026.11.21-2026.12.20"
+    },
+    {
+      "rank": 13,
+      "owner": "anthropics",
+      "name": "skills",
+      "full_name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_total": 209957,
+      "forks_total": 24564,
+      "contributors_visible": 0,
+      "period_stars": 12795,
+      "period_stars_label": "12,795 stars 2026.11.21-2026.12.20"
+    },
+    {
+      "rank": 14,
+      "owner": "obra",
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars_total": 340969,
+      "forks_total": 30342,
+      "contributors_visible": 0,
+      "period_stars": 21910,
+      "period_stars_label": "21,910 stars 2026.11.21-2026.12.20"
+    },
+    {
+      "rank": 15,
+      "owner": "kajisho5",
+      "name": "ffmpeg-skill",
+      "full_name": "kajisho5/ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "language": "Python",
+      "stars_total": 17954,
+      "forks_total": 1364,
+      "contributors_visible": 0,
+      "period_stars": 9770,
+      "period_stars_label": "9,770 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 16,
@@ -228,39 +228,39 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
       "language": "HTML",
-      "stars_total": 10914,
-      "forks_total": 1221,
+      "stars_total": 11343,
+      "forks_total": 1267,
       "contributors_visible": 0,
-      "period_stars": 3180,
-      "period_stars_label": "3,180 stars 2026.11.20-2026.12.19"
+      "period_stars": 3233,
+      "period_stars_label": "3,233 stars 2026.11.21-2026.12.20"
     },
     {
       "rank": 17,
+      "owner": "jingyaogong",
+      "name": "minimind",
+      "full_name": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "language": "Python",
+      "stars_total": 77545,
+      "forks_total": 10076,
+      "contributors_visible": 0,
+      "period_stars": 11171,
+      "period_stars_label": "11,171 stars 2026.11.21-2026.12.20"
+    },
+    {
+      "rank": 18,
       "owner": "LadybirdBrowser",
       "name": "ladybird",
       "full_name": "LadybirdBrowser/ladybird",
       "url": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "stars_total": 72243,
+      "stars_total": 72378,
       "forks_total": 3494,
       "contributors_visible": 0,
-      "period_stars": 5331,
-      "period_stars_label": "5,331 stars 2026.11.20-2026.12.19"
-    },
-    {
-      "rank": 18,
-      "owner": "kajisho5",
-      "name": "ffmpeg-skill",
-      "full_name": "kajisho5/ffmpeg-skill",
-      "url": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "stars_total": 17744,
-      "forks_total": 1350,
-      "contributors_visible": 0,
-      "period_stars": 9776,
-      "period_stars_label": "9,776 stars 2026.11.20-2026.12.19"
+      "period_stars": 5425,
+      "period_stars_label": "5,425 stars 2026.11.21-2026.12.20"
     }
   ]
 }
